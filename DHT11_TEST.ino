@@ -10,7 +10,7 @@ DHT dht(DHTPIN, DHTTYPE);
 
 // ================= 新增/修改部分 =================
 #define ONBOARD_LED LED_BUILTIN // 使用板载 L 灯（UNO 为 13 脚）
-int groupNumber = 1;            // 【修改这里】改成你们组的组号
+int groupNumber = 5;            // 本组组号：5
 
 unsigned long previousMillis = 0; // 记录上次时间（备用，当前版本未使用）
 int blinkInterval = 500;          // 闪烁间隔，初始值
