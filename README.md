@@ -39,15 +39,17 @@
 2. Arduino IDE 选择开发板型号（UNO）与对应串口。
 3. 打开 `DHT11_TEST.ino`：「验证」编译 →「上传」烧录。
 4. 打开串口监视器，波特率设为 **9600**。
-5. 每 2 秒输出一行，格式：`Group: 1 | Humidity: xx% Temperature: xx°C ...`；板载 LED（D13）按当前温度快慢闪烁。
+5. 每 2 秒输出一行，格式：`Group: 5 | Humidity: xx% Temperature: xx°C ...`；板载 LED（D13）按当前温度快慢闪烁。
 
-## 修改组号
+## 组号
 
-打开 `DHT11_TEST.ino`，找到这一行，把 `1` 改成你们组的组号：
+本组组号为 5，代码中已设置为：
 
 ```cpp
-int groupNumber = 1;            // 【修改这里】改成你们组的组号
+int groupNumber = 5;            // 本组组号：5
 ```
+
+换组或换实验台时，直接改这一行的数字即可。
 
 ## 目录结构
 
